@@ -1,0 +1,17 @@
+{
+  "method": "Built-in image generation",
+  "prompts": [
+    [
+      "landscape",
+      "Use case: photorealistic-natural. Create an extraordinary premium real-estate editorial website hero, wide 16:9. Sunrise over the low rugged Aravalli foothills near Sohna India, with a beautiful tranquil acacia and native grass meadow in foreground, warm sunlight entering from upper right, deep olive foliage, soft atmospheric layers and pale warm sky. Fine natural landscape photography, subtle film grain, realistic geography, no alpine mountains, no buildings, no text, no logos. Composition lower half meadow and undulating hills, upper half breathable sky, cinematic and sophisticated rather than oversaturated. This is an illustrative regional landscape, not a documentary project photo."
+    ],
+    [
+      "garden",
+      "Use case: photorealistic-natural. Ultra refined architectural landscape photograph of an imagined low-rise residential garden neighbourhood in northern India. Wide 16:9 composition. Eye-level view along a curving warm stone walking path through native ornamental grasses and elegant mature trees at late afternoon, scattered modest contemporary white lime-plaster and warm stone two-storey homes just barely visible behind greenery. Strong foreground depth, sunlit leaves, dappled shade, architect-designed quiet landscape, candid photorealistic detail. No pool, no tower, no text, no logo. Expensive editorial photography and restrained natural colours. Concept imagery, not an actual property."
+    ],
+    [
+      "home",
+      "Use case: photorealistic-natural. Premium architectural editorial photo, wide 16:9. An imagined sophisticated modest two-storey independent contemporary Indian home, pale limestone, warm off-white plaster, wood shutters, recessed balcony, small private courtyard with one sculptural tree and gravel and native grasses. Warm evening lights within, twilight blue sky, slightly oblique view from the quiet landscaped street. Fine detailing and realistic construction, restrained elegant facade, cinematic luxury architectural photography. No people, no text, no branding, no pool, no extravagant mansion. This will illustrate the creative possibilities of a residential plot, not a promised delivered villa."
+    ]
+  ]
+}
